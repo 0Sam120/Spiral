@@ -1,0 +1,246 @@
+fileFormatVersion: 2
+guid: 6beed7b142327bd44b7af07563773434
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 0
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bandit_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1333
+        height: 2000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline:
+      - - {x: 666.5, y: 1000}
+        - {x: -666.5, y: 1000}
+        - {x: -666.5, y: -1000}
+        - {x: -316.5, y: -1000}
+        - {x: 666.5, y: -1000}
+      - - {x: -638.5, y: 757}
+        - {x: -431.5, y: 754}
+        - {x: -420.5, y: 993}
+        - {x: -643.5, y: 993}
+      - - {x: -631.5, y: 530}
+        - {x: -426.5, y: 525}
+        - {x: -445.5, y: 749}
+        - {x: -627.5, y: 750}
+      - - {x: -629.5, y: 294}
+        - {x: -432.5, y: 294}
+        - {x: -468.5, y: 516}
+        - {x: -605.5, y: 523}
+      - - {x: -619.5, y: 61}
+        - {x: -454.5, y: 73}
+        - {x: -455.5, y: 293}
+        - {x: -609.5, y: 292}
+      - - {x: -629.5, y: -162}
+        - {x: -445.5, y: -169}
+        - {x: -468.5, y: 64}
+        - {x: -599.5, y: 56}
+      - - {x: -651.5, y: -381}
+        - {x: -435.5, y: -373}
+        - {x: -469.5, y: -167}
+        - {x: -607.5, y: -161}
+      - - {x: -625.5, y: -591}
+        - {x: -463.5, y: -591}
+        - {x: -463.5, y: -378}
+        - {x: -626.5, y: -390}
+      - - {x: -606.5, y: -794}
+        - {x: -412.5, y: -805}
+        - {x: -440.5, y: -600}
+        - {x: -603.5, y: -601}
+      - - {x: -622.5, y: -996}
+        - {x: -437.5, y: -996}
+        - {x: -437.5, y: -809}
+        - {x: -628.5, y: -803}
+      - - {x: -370.5, y: -1000}
+        - {x: -312.5, y: -1000}
+        - {x: -173.5, y: -1000}
+        - {x: -177.5, y: -811}
+        - {x: -341.5, y: -811}
+      - - {x: -138.5, y: -1000}
+        - {x: 49.5, y: -991}
+        - {x: 49.5, y: -816}
+        - {x: -134.5, y: -816}
+      - - {x: 93.5, y: -1000}
+        - {x: 304.5, y: -996}
+        - {x: 304.5, y: -832}
+        - {x: 139.5, y: -870}
+      - - {x: 318.5, y: -999}
+        - {x: 574.5, y: -999}
+        - {x: 547.5, y: -910}
+        - {x: 329.5, y: -938}
+      - - {x: -344.5, y: 756}
+        - {x: -158.5, y: 749}
+        - {x: -158.5, y: 992}
+        - {x: -388.5, y: 992}
+      - - {x: -354.5, y: 538}
+        - {x: -161.5, y: 495}
+        - {x: -168.5, y: 741}
+        - {x: -373.5, y: 741}
+      - - {x: -364.5, y: 312}
+        - {x: -161.5, y: 288}
+        - {x: -167.5, y: 461}
+        - {x: -379.5, y: 566}
+      - - {x: -366.5, y: 55}
+        - {x: -117.5, y: 55}
+        - {x: -140.5, y: 260}
+        - {x: -378.5, y: 297}
+      - - {x: -119.5, y: 763}
+        - {x: 43.5, y: 763}
+        - {x: 43.5, y: 982}
+        - {x: -119.5, y: 982}
+      - - {x: -118.5, y: 550}
+        - {x: 38.5, y: 550}
+        - {x: 38.5, y: 753}
+        - {x: -118.5, y: 753}
+      - - {x: -112.5, y: 337}
+        - {x: 39.5, y: 337}
+        - {x: 39.5, y: 537}
+        - {x: -112.5, y: 537}
+      - - {x: -108.5, y: 142}
+        - {x: 37.5, y: 142}
+        - {x: 37.5, y: 326}
+        - {x: -108.5, y: 326}
+      - - {x: 159.5, y: 754}
+        - {x: 324.5, y: 758}
+        - {x: 344.5, y: 987}
+        - {x: 161.5, y: 978}
+      - - {x: 163.5, y: 495}
+        - {x: 342.5, y: 543}
+        - {x: 336.5, y: 743}
+        - {x: 173.5, y: 740}
+      - - {x: 141.5, y: 296}
+        - {x: 373.5, y: 301}
+        - {x: 318.5, y: 542}
+        - {x: 167.5, y: 474}
+      - - {x: 87.5, y: 65}
+        - {x: 358.5, y: 63}
+        - {x: 351.5, y: 291}
+        - {x: 142.5, y: 282}
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5af424ea30267c040911a6ce9d7c9b8f
+      internalID: 2129988155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a07c2779a4eb22e4481507671a02884d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bandit_sprite_sheet_0: 2129988155
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

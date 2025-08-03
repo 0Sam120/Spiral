@@ -1,0 +1,3866 @@
+fileFormatVersion: 2
+guid: 6dea05bb24dc7fd46abe56c5a8e6d36c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1143
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a830247ad653c4eb6f68deeb30ddd6
+      internalID: 111670182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_1
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1146
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 834cc2444dbf4b649967256301f54ec9
+      internalID: -434211887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_2
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 1146
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 544a3c6ef2d4eab4883811047bc26c58
+      internalID: -590450959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_3
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1150
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abac0c8e710354440a8ce9bf704240c8
+      internalID: 827691914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_4
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1148
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc602a93b182ab84fad308832718169a
+      internalID: -1875596970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_5
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1156
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4acda815cd14f47478fc8740cb74ec96
+      internalID: -1687870049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_6
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1143
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f8264e99c7e15a40953ba7208d9cfd3
+      internalID: -183416254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_7
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1146
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0502c7eb36857564cac4316135d9987b
+      internalID: -1809286548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_8
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1146
+        width: 84
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8c022d040782af4fa37e7aeee33feda
+      internalID: -1725896114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_9
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1148
+        width: 61
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a019a9949614a65438db6b59108ae2e9
+      internalID: -2088075779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_10
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1066
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca00a9d7cce6a1146a90d7bd444b47ea
+      internalID: 1368129114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_11
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1069
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7101f8c3f9fde8d408aaa38762be798a
+      internalID: -1047933198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_12
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1069
+        width: 85
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda0ed55b2ff218458dc8252ff7563ab
+      internalID: 2008484434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_13
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1071
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a172948ced1f8459f2d464ed5e98e1
+      internalID: -295584047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_14
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1066
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b356f0b03a07b8e4a9bfc23a71e7d619
+      internalID: 118252073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_15
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 1069
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13fc0c3c141fa3242841c4adeb7f754e
+      internalID: -72509432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_16
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1069
+        width: 86
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d3c9f5578c7f3e4fadf1ef10179735e
+      internalID: 353170221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_17
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 1071
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c4c25a297022b945b3ddb44e84c8f4a
+      internalID: -1741570426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_18
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 973
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22d633bf8cb6bea4898d1a38d77d13f7
+      internalID: 1977715287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_19
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 971
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0064f30f92676f14a8b400eb03522dd9
+      internalID: -1013892829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_20
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1030
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25ed836bf3b0859478a767cfe2accc34
+      internalID: -1343761360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_21
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1028
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77c97e43b1e81946a727a2010a1e107
+      internalID: 1375669002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_22
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 968
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086d741b786d4c34ca3d9b408b682eae
+      internalID: -1184688845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_23
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1014
+        width: 113
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29365949a1805794394da1ef39193333
+      internalID: 48840148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_24
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 973
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b2c311c91a4d64d866876cdacf5ec6
+      internalID: -1165694196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_25
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 971
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5369aaffc9f35ae4fb0d7c30d875a9f5
+      internalID: 676268019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_26
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1030
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef126acba14d47d4f8da68e79026d7a4
+      internalID: 176050926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_27
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1028
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d229380bc66833048860ada2d80db72b
+      internalID: -1227826088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_28
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 968
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f30efd8a7b6e446aa5b274084bb97a
+      internalID: 1482523577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_29
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 987
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a172c92734324274b9352a9d7c4977e4
+      internalID: -141591351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_30
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 988
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38144fd0239f6c44abfdf87b2a5561aa
+      internalID: 214645005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_31
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 982
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdf111108ffac1b40a7d6d209f8680dc
+      internalID: -5171782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_32
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 988
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 006dad5785a7d8b48a4194faa49d74a3
+      internalID: 1888859098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_33
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 903
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f8f52f54eadd3f46800cf93412fe47e
+      internalID: -646141323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_34
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 906
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eb69787f48884f4a804354d9ecf23e7
+      internalID: 546432022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_35
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 906
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f0edbe6cfbebd940a3f027e88446576
+      internalID: 1058603662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_36
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 910
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d315374589468514e80e70a6e2f90ee0
+      internalID: 715421577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_37
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 908
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58392ebe7a147b42b56a5290765b673
+      internalID: 1861703046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_38
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 916
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab670b4bd5695a048813ffaee6631845
+      internalID: 1932002433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_39
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 903
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e3a727ef4f7e844aea9106908ed1f0
+      internalID: 89711861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_40
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 906
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c9d8ad1959dc15478c0974e3dfce9ed
+      internalID: 1047699582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_41
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 906
+        width: 84
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b1ed29ae72f5de4f91d24f9177b5af0
+      internalID: 1866044841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_42
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 908
+        width: 61
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17d62f1424c9ab54da0eb1629668addf
+      internalID: 1382166447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_43
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 826
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2ce5c445a7da094cb7659985b8c60d8
+      internalID: -1580323979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_44
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 829
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d743ffe515dd4a44b043e293291be07
+      internalID: 752935122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_45
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 829
+        width: 85
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c68f9152b442143a3af052220c2e08
+      internalID: 1719634249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_46
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 831
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5afaee0813531e7468a5b5074cd172ec
+      internalID: -1762152230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_47
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 826
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 641cb426e34766a4ab85c3611b895dfd
+      internalID: -1756526733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_48
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 829
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9917914e2fa7ed54c92bcf31aa3a4ab8
+      internalID: -1017550783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_49
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 829
+        width: 86
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e726545d374b4d49a2c0794ce416a01
+      internalID: 1070066177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_50
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 831
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 505249d9f500679449463b08fb487065
+      internalID: 224617429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_51
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 733
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6949cbaed5a3184c9d07d2ca8edc2af
+      internalID: -1001360409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_52
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 731
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bd4d62c3c2c60040a88b9250be6db26
+      internalID: -1899432209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_53
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 790
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eca52fa0cd7f3f4286369d3461d357f
+      internalID: 1666133076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_54
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 788
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dcf106302e4c0f4597f5e492a19a3f3
+      internalID: -421551735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_55
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 728
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf95616271484314aa41ff8be8ebe6f3
+      internalID: -2013796940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_56
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 762
+        width: 86
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9150d317ac0014e4db86822d2038092e
+      internalID: 2055928036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_57
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 733
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b5bbc56a095441429acf817bdb3f5dd
+      internalID: -1814269004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_58
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 731
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5a72c6b25c56f4580a56adef1f913e
+      internalID: -1502287298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_59
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 790
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8afd18c06ce94b7408e87c5c9e48c2bc
+      internalID: 1802860823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_60
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 788
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dff14fc92f066b41b5a0fcf8900b053
+      internalID: -2126371350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_61
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 728
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e2b5adc12705e64c84b2d548ee6c9d7
+      internalID: 197625504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_62
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 748
+        width: 77
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43678a71cf54b6e4185e7f69b9111c27
+      internalID: -1825743426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_63
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 748
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d68b3c35827d64f818fd7a9c250c19
+      internalID: 56108253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_64
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 748
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10b823b302d465d4aac16bb2e40b6ab6
+      internalID: 317936969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_65
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 663
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f4097fe50e9bb46b8a55112dbd4641
+      internalID: 852733149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_66
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 666
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c614db8f9d4f004dabb7be8e8a4c913
+      internalID: -996542560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_67
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 666
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6bc01c9ffdd214c8718ca7689b27e5
+      internalID: 504493366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_68
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 670
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ebe8bfaf5b0e8419cbdf934ec66bc2
+      internalID: 433497794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_69
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 668
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4761cbf442c86540b60b7f8545057a7
+      internalID: -1597857245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_70
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 676
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ef4a8ec59146944be599dd39b3d6d6
+      internalID: 508981916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_71
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 663
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9610a3f661ab454ca20dee113d93eac
+      internalID: -2071036185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_72
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 666
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f12cce5ab9c4be49abbcd608eaf061c
+      internalID: 926304812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_73
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 666
+        width: 84
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7098b39ce9cd1848956ac58a70bc45b
+      internalID: -1275830980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_74
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 668
+        width: 61
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b93e87f5ec6634ab1461d60f79d8f0
+      internalID: -38367851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_75
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 586
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4a6bffb1d7b4394c9ae1484b32f52ea
+      internalID: -976995584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_76
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 589
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66d59db9f51b9bd4391a7601260b3d64
+      internalID: 92924340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_77
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 589
+        width: 85
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7ea72829a99a0428958e1b8bf916bf
+      internalID: 242590102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_78
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 591
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d2472f1d5a2bf4d896941505ec4308
+      internalID: 2080681006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_79
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 586
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73dea516b66ab4b4181d7bd17906dad2
+      internalID: -384332870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_80
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 589
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37aec1acd9cf0174c86d3cb3976d0720
+      internalID: 1159658511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_81
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 589
+        width: 86
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806a375ceadd15c4cb7c8563a2856d63
+      internalID: -37670624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_82
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 591
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc2f14c1e36d951499915c98c33052b4
+      internalID: 1054162107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_83
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 493
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56898b2fb2ce1984183d3e0522bb5e4b
+      internalID: 1832951557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_84
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 491
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61784bfc5b318b941bbc9c804e44b1bd
+      internalID: 153583074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_85
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 550
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e9442a0fd57614bb961202188c7232
+      internalID: -1525580308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_86
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 548
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e22add49d915396468f5acd6a5708f99
+      internalID: -902593169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_87
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 488
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 167d48131c122e44a824d760dea18958
+      internalID: 697499987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_88
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 520
+        width: 89
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1dc87cbabc2194091531a89501af38
+      internalID: -395298635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_89
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 493
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0ea8796fbfdcf04db2673f526794887
+      internalID: -477014346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_90
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 491
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8948b18e6a70a148965ba7f0d7b221f
+      internalID: 1926840240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_91
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 550
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4aa408d05fe5cf4e8c71fd3e4ec2924
+      internalID: 894615585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_92
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 548
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9a71bf7e1832044b296804bdba851b
+      internalID: 228006211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_93
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 488
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e53669c3fc823ef459cf679595fd0002
+      internalID: -1017413959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_94
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 502
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca767fad5f1f7b642b48b3ade1bedb20
+      internalID: -1374534331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_95
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 508
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c77aaa54bae10f48afcf641fbefe06f
+      internalID: -2060288083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_96
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 488
+        width: 92
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eecf3effd649aeb418b0d137604f8194
+      internalID: 1104784416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_97
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 508
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7f8f501ed3ebea48a3cffebfa331864
+      internalID: -455877842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_98
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 423
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0dcb14f385fa0b48b731248ab91912b
+      internalID: -938231320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_99
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 426
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263c1881553d067478966b19431e8cdf
+      internalID: -1216200800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_100
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 426
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2fdf0ec9b4f2b244858d5fb93582c73
+      internalID: -1010711368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_101
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 430
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988c14586558110418944dd3e2ac0913
+      internalID: 598759200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_102
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 428
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52cf48df339ce3b4fa32e3ec0a88b03d
+      internalID: 585363169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_103
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 436
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07fc61341c0d7f140ad0dee6e508f149
+      internalID: -219869913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_104
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 423
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c65e03d1b3f9a74da36ad0a828e7513
+      internalID: -373484686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_105
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 426
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 081c97d01d84f0d41b38835d1d1b4131
+      internalID: -1903434003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_106
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 426
+        width: 84
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daca55d8baf7d6e47a478c7bd2e4513f
+      internalID: -1146175084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_107
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 428
+        width: 61
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2a750e48cf132740aa7882241d5f6b4
+      internalID: 927531351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_108
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 346
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6211c64189abe43be273c9200c31c4
+      internalID: -527796379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_109
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 349
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e69af6495296a4290c761782b82664
+      internalID: -1718931770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_110
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 349
+        width: 85
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5cd41423fd86674ab9ea4ac4edaaa12
+      internalID: -1430782340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_111
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 351
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69a6d55ac5f39f44491e9085920fee18
+      internalID: -1804192545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_112
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 346
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc4465253265f1b47b8c5b965c71df0b
+      internalID: -1471460726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_113
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 349
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81322c053c37ae9429587be2f37d0316
+      internalID: -700263818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_114
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 349
+        width: 86
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 700bd04a748a79846a011b1642a76af4
+      internalID: -1209336858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_115
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 351
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0247172a223b124bbb333baa495e40f
+      internalID: -604718431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_116
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 253
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0273b89dfa0ae647bd313ea1f2333b0
+      internalID: 385201635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_117
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 251
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc188272140654c46b54fb9da4ea3102
+      internalID: 604668105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_118
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 310
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69c9412edded09459a76b3a3457daee
+      internalID: 418541786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_119
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 308
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f306ce1551fbad847adc09c8c3759927
+      internalID: 1944981129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_120
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 248
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d695457938551074f91dbf8c62917b7c
+      internalID: 1783496287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_121
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 301
+        width: 85
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ffcb019bb4b5ed4b8382b55a6892532
+      internalID: 1300352566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_122
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 253
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2daaa6fae408ccc4984ef4f5f716713e
+      internalID: 450340230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_123
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 251
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb993a991b2c694d9aa3d6194a606ab
+      internalID: 334069027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_124
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 310
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7923a723f897fab459bb906d5db19b66
+      internalID: 1711869080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_125
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 308
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 310239c32291a9f4ab9ad6da66a2ca23
+      internalID: -1932975735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_126
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 248
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2b2fc8759221e40becdcb43d9b2105
+      internalID: -848728873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_127
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 274
+        width: 79
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 606cb33b57c781f42815319d5122fd46
+      internalID: -1835711156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_128
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 268
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0344de412ca662044a9f8a959b6c4d1c
+      internalID: 432143471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_129
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 268
+        width: 92
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27a25c5a21ef1d43988e18e45e6fe9b
+      internalID: -122584981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_130
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 268
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efcbcdbb53118db419755b39c481de6f
+      internalID: 437724450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_131
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 183
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc52597e0e85ea5459410ffc3f83f1b3
+      internalID: -2109043443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_132
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 186
+        width: 58
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32be534758e01f340a129da2fc15fe1d
+      internalID: -738214147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_133
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 186
+        width: 65
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc7e264658c8738488acc6ef4df36575
+      internalID: -1980066794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_134
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 190
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937bc72bf6c2a754083b5e02dd2366b1
+      internalID: 932627143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_135
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 188
+        width: 55
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39aa128b43071f46b604e342e499636
+      internalID: 1822660238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_136
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 196
+        width: 4
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcda9accd85af044198e1ea0ef2cfc1b
+      internalID: -2104884175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_137
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 183
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5390379a012f9741ac755631021efaa
+      internalID: 992308565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_138
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 186
+        width: 59
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: debd072d5a4e66d409e4c9c41d2d5068
+      internalID: -750944147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_139
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 186
+        width: 84
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4062cf11c563504bbbc138e86c8f1dc
+      internalID: -1628550975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_140
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 188
+        width: 61
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73ea4625e6a428a468f621b29371e1a0
+      internalID: -1198322686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_141
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 106
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e65e1bfc3daf8d24da47a250c5eb367f
+      internalID: -327038752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_142
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 109
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3a7de764136104f96ddae870cc8603
+      internalID: 654029366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_143
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 109
+        width: 85
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64626def270fa074881aa10bb7b8c065
+      internalID: -190163697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_144
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 111
+        width: 58
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127071ae429c17f4d80439c9a3ef78fc
+      internalID: -1332511710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_145
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 106
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d05435a31741349b258b1ebb193ed2
+      internalID: -646340612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_146
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 109
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b07c3705ff80f44ca1f48691c68d100
+      internalID: -1429828078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_147
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 109
+        width: 86
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e5b82aa1aca3648b734fb8d68e34f1
+      internalID: 1723135841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_148
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 111
+        width: 59
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff958d925beefd64d922641c693606ff
+      internalID: 1132495201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_149
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 13
+        width: 59
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044bcfe225b5c7447a7acec21b08e862
+      internalID: -251570216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_150
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 11
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2615a48fd85727548b84d6b177d040f2
+      internalID: 1843148128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_151
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 70
+        width: 7
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62fd2f2a01baa6b48ba1ee7e1d261ce0
+      internalID: -1966114793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_152
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 68
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d14c27876c01a6448ee76c83ace9aa1
+      internalID: -694203896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_153
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 8
+        width: 79
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e835f2b3c2f61d44dba76f1137e2105b
+      internalID: 304842448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_154
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 22
+        width: 92
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bfee202bb8f1344eb4bd0f21d761c19
+      internalID: 2120924696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_155
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 13
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a9652fea802ac84e967223b096e6181
+      internalID: -638958419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_156
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 11
+        width: 71
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aeaa783da18aab40ba839220e737550
+      internalID: -750396931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_157
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 70
+        width: 6
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69c0bdbde5442234f96bb08e6f65d9ab
+      internalID: -632442715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_158
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 68
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f753d40787b12b4193ea341cec67e40
+      internalID: 1954525172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_159
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 8
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed96930fc28172449877f0ed2c5da170
+      internalID: 518878125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_160
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 28
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5f489ca5e522344bbd2e34f9ab66561
+      internalID: 1295869797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_161
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 28
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b93b50fc56acb4489df3b3d99a8fd1f
+      internalID: 838466574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: POLLwipBWepbase23_162
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 30
+        width: 56
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5e5be7576538043a210a4214eede40
+      internalID: -1850773679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0898c9d66a8eff04091aa003e21fdc65
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      POLLwipBWepbase23_0: 111670182
+      POLLwipBWepbase23_1: -434211887
+      POLLwipBWepbase23_10: 1368129114
+      POLLwipBWepbase23_100: -1010711368
+      POLLwipBWepbase23_101: 598759200
+      POLLwipBWepbase23_102: 585363169
+      POLLwipBWepbase23_103: -219869913
+      POLLwipBWepbase23_104: -373484686
+      POLLwipBWepbase23_105: -1903434003
+      POLLwipBWepbase23_106: -1146175084
+      POLLwipBWepbase23_107: 927531351
+      POLLwipBWepbase23_108: -527796379
+      POLLwipBWepbase23_109: -1718931770
+      POLLwipBWepbase23_11: -1047933198
+      POLLwipBWepbase23_110: -1430782340
+      POLLwipBWepbase23_111: -1804192545
+      POLLwipBWepbase23_112: -1471460726
+      POLLwipBWepbase23_113: -700263818
+      POLLwipBWepbase23_114: -1209336858
+      POLLwipBWepbase23_115: -604718431
+      POLLwipBWepbase23_116: 385201635
+      POLLwipBWepbase23_117: 604668105
+      POLLwipBWepbase23_118: 418541786
+      POLLwipBWepbase23_119: 1944981129
+      POLLwipBWepbase23_12: 2008484434
+      POLLwipBWepbase23_120: 1783496287
+      POLLwipBWepbase23_121: 1300352566
+      POLLwipBWepbase23_122: 450340230
+      POLLwipBWepbase23_123: 334069027
+      POLLwipBWepbase23_124: 1711869080
+      POLLwipBWepbase23_125: -1932975735
+      POLLwipBWepbase23_126: -848728873
+      POLLwipBWepbase23_127: -1835711156
+      POLLwipBWepbase23_128: 432143471
+      POLLwipBWepbase23_129: -122584981
+      POLLwipBWepbase23_13: -295584047
+      POLLwipBWepbase23_130: 437724450
+      POLLwipBWepbase23_131: -2109043443
+      POLLwipBWepbase23_132: -738214147
+      POLLwipBWepbase23_133: -1980066794
+      POLLwipBWepbase23_134: 932627143
+      POLLwipBWepbase23_135: 1822660238
+      POLLwipBWepbase23_136: -2104884175
+      POLLwipBWepbase23_137: 992308565
+      POLLwipBWepbase23_138: -750944147
+      POLLwipBWepbase23_139: -1628550975
+      POLLwipBWepbase23_14: 118252073
+      POLLwipBWepbase23_140: -1198322686
+      POLLwipBWepbase23_141: -327038752
+      POLLwipBWepbase23_142: 654029366
+      POLLwipBWepbase23_143: -190163697
+      POLLwipBWepbase23_144: -1332511710
+      POLLwipBWepbase23_145: -646340612
+      POLLwipBWepbase23_146: -1429828078
+      POLLwipBWepbase23_147: 1723135841
+      POLLwipBWepbase23_148: 1132495201
+      POLLwipBWepbase23_149: -251570216
+      POLLwipBWepbase23_15: -72509432
+      POLLwipBWepbase23_150: 1843148128
+      POLLwipBWepbase23_151: -1966114793
+      POLLwipBWepbase23_152: -694203896
+      POLLwipBWepbase23_153: 304842448
+      POLLwipBWepbase23_154: 2120924696
+      POLLwipBWepbase23_155: -638958419
+      POLLwipBWepbase23_156: -750396931
+      POLLwipBWepbase23_157: -632442715
+      POLLwipBWepbase23_158: 1954525172
+      POLLwipBWepbase23_159: 518878125
+      POLLwipBWepbase23_16: 353170221
+      POLLwipBWepbase23_160: 1295869797
+      POLLwipBWepbase23_161: 838466574
+      POLLwipBWepbase23_162: -1850773679
+      POLLwipBWepbase23_17: -1741570426
+      POLLwipBWepbase23_18: 1977715287
+      POLLwipBWepbase23_19: -1013892829
+      POLLwipBWepbase23_2: -590450959
+      POLLwipBWepbase23_20: -1343761360
+      POLLwipBWepbase23_21: 1375669002
+      POLLwipBWepbase23_22: -1184688845
+      POLLwipBWepbase23_23: 48840148
+      POLLwipBWepbase23_24: -1165694196
+      POLLwipBWepbase23_25: 676268019
+      POLLwipBWepbase23_26: 176050926
+      POLLwipBWepbase23_27: -1227826088
+      POLLwipBWepbase23_28: 1482523577
+      POLLwipBWepbase23_29: -141591351
+      POLLwipBWepbase23_3: 827691914
+      POLLwipBWepbase23_30: 214645005
+      POLLwipBWepbase23_31: -5171782
+      POLLwipBWepbase23_32: 1888859098
+      POLLwipBWepbase23_33: -646141323
+      POLLwipBWepbase23_34: 546432022
+      POLLwipBWepbase23_35: 1058603662
+      POLLwipBWepbase23_36: 715421577
+      POLLwipBWepbase23_37: 1861703046
+      POLLwipBWepbase23_38: 1932002433
+      POLLwipBWepbase23_39: 89711861
+      POLLwipBWepbase23_4: -1875596970
+      POLLwipBWepbase23_40: 1047699582
+      POLLwipBWepbase23_41: 1866044841
+      POLLwipBWepbase23_42: 1382166447
+      POLLwipBWepbase23_43: -1580323979
+      POLLwipBWepbase23_44: 752935122
+      POLLwipBWepbase23_45: 1719634249
+      POLLwipBWepbase23_46: -1762152230
+      POLLwipBWepbase23_47: -1756526733
+      POLLwipBWepbase23_48: -1017550783
+      POLLwipBWepbase23_49: 1070066177
+      POLLwipBWepbase23_5: -1687870049
+      POLLwipBWepbase23_50: 224617429
+      POLLwipBWepbase23_51: -1001360409
+      POLLwipBWepbase23_52: -1899432209
+      POLLwipBWepbase23_53: 1666133076
+      POLLwipBWepbase23_54: -421551735
+      POLLwipBWepbase23_55: -2013796940
+      POLLwipBWepbase23_56: 2055928036
+      POLLwipBWepbase23_57: -1814269004
+      POLLwipBWepbase23_58: -1502287298
+      POLLwipBWepbase23_59: 1802860823
+      POLLwipBWepbase23_6: -183416254
+      POLLwipBWepbase23_60: -2126371350
+      POLLwipBWepbase23_61: 197625504
+      POLLwipBWepbase23_62: -1825743426
+      POLLwipBWepbase23_63: 56108253
+      POLLwipBWepbase23_64: 317936969
+      POLLwipBWepbase23_65: 852733149
+      POLLwipBWepbase23_66: -996542560
+      POLLwipBWepbase23_67: 504493366
+      POLLwipBWepbase23_68: 433497794
+      POLLwipBWepbase23_69: -1597857245
+      POLLwipBWepbase23_7: -1809286548
+      POLLwipBWepbase23_70: 508981916
+      POLLwipBWepbase23_71: -2071036185
+      POLLwipBWepbase23_72: 926304812
+      POLLwipBWepbase23_73: -1275830980
+      POLLwipBWepbase23_74: -38367851
+      POLLwipBWepbase23_75: -976995584
+      POLLwipBWepbase23_76: 92924340
+      POLLwipBWepbase23_77: 242590102
+      POLLwipBWepbase23_78: 2080681006
+      POLLwipBWepbase23_79: -384332870
+      POLLwipBWepbase23_8: -1725896114
+      POLLwipBWepbase23_80: 1159658511
+      POLLwipBWepbase23_81: -37670624
+      POLLwipBWepbase23_82: 1054162107
+      POLLwipBWepbase23_83: 1832951557
+      POLLwipBWepbase23_84: 153583074
+      POLLwipBWepbase23_85: -1525580308
+      POLLwipBWepbase23_86: -902593169
+      POLLwipBWepbase23_87: 697499987
+      POLLwipBWepbase23_88: -395298635
+      POLLwipBWepbase23_89: -477014346
+      POLLwipBWepbase23_9: -2088075779
+      POLLwipBWepbase23_90: 1926840240
+      POLLwipBWepbase23_91: 894615585
+      POLLwipBWepbase23_92: 228006211
+      POLLwipBWepbase23_93: -1017413959
+      POLLwipBWepbase23_94: -1374534331
+      POLLwipBWepbase23_95: -2060288083
+      POLLwipBWepbase23_96: 1104784416
+      POLLwipBWepbase23_97: -455877842
+      POLLwipBWepbase23_98: -938231320
+      POLLwipBWepbase23_99: -1216200800
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
